@@ -28,20 +28,32 @@
   <!-- HERO -->
   <section id="hero">
     <h1>Hi, I’m Carissa</h1>
-  </section>
+<section id="about">
+  <h2>About Me</h2>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I'm currently in my final year studying Computer Science with a concentration in Software Design at the <span style="color: red;">University of Houston</span>.</p>
-    I have wide-ranging interests and I like connecting them. Visual arts shape how I approach layout and color;
-      web design lets me bring ideas to life; and cybersecurity keeps me thinking about safe-by-default choices.
-      Above all, I enjoy building web experiences that help people.
-    <p class="muted reveal" style="margin-bottom:16px">
+  <p>
+    I recently graduated from the <span style="color: red;">University of Houston</span> 
+    with a Bachelor of Science in Computer Science and a concentration in Software Design.
+  </p>
 
+  <p>
+    I’m passionate about becoming a full-stack developer, building applications 
+    that are both user-friendly on the front end and robust on the back end. 
+    I enjoy working across the entire stack — from designing clean interfaces 
+    to implementing APIs and managing databases.
+  </p>
 
-    </p>
-  </section>
+  <p>
+    I’m also deeply interested in cybersecurity. 
+    I believe great software should not only function well, but also protect 
+    user data and anticipate vulnerabilities from the start.
+  </p>
+
+  <p>
+    Outside of coding, I enjoy going to the gym, staying active, and exploring 
+    creative outlets like visual design and web layout.
+  </p>
+</section>
 
   <!-- PROJECTS -->
   <section id="projects">
@@ -49,21 +61,42 @@
 
     
     <div class="projects grid">
-      <!--Project 1-->
+      <!-- Project 1 -->
       <article class="card reveal">
-        <div class="thumb" style="background-image:url('assets/img/vms-thumb.png');background-size:cover;background-position:center;"></div>
+        <div class="thumb" style="background-image:url('assets/img/weather-thumb.png');background-size:cover;background-position:center;"></div>
         <div class="content">
           <h3 style="margin:0 0 6px">WeatherGetBetter</h3>
           <p class="muted">
-            Currently Building a iOS app that shows current, hourly, and 7-day forecasts with location-based weather, city search + favorites.
-            It performs REST API calls (GET) to a third-party weather service to fetch JSON for conditions and forecasts, implemented with Swift/SwiftUI using MVVM
+            iOS weather application built with SwiftUI using MVVM architecture. 
+            Fetches current, hourly, and 7-day forecasts via REST API calls (GET) 
+            to a third-party weather service using async/await. 
+            Includes city search, CoreLocation integration, favorites, 
+            and persistent °F/°C toggle settings.
           </p>
           <div>
-            
+            <a class="tag" href="https://github.com/caribec/WeatherGetBetter" target="_blank" rel="noopener">Repo</a>
+
           </div>
         </div>
       </article>
       <!-- Project 2 -->
+      <article class="card reveal">
+        <div class="thumb" style="background-image:url('assets/img/trashtalk-thumb.png');background-size:cover;background-position:center;"></div>
+        <div class="content">
+          <h3 style="margin:0 0 6px">TrashTalk</h3>
+          <p class="muted">
+            Full-stack web application built during a hackathon to classify items 
+            as recyclable or compostable using the Gemini API. 
+            Backend developed in Node.js/Express to handle image uploads and 
+            API requests, returning real-time classification guidance. 
+            Frontend built with HTML/CSS/JavaScript for dynamic image input.
+          </p>
+          <div>
+            <a class="tag" href="https://github.com/caribec/TrashTalk" target="_blank" rel="noopener">Repo</a>
+          </div>
+        </div>
+      </article>
+      <!-- Project 4 -->
       <article class="card reveal">
         <div class="thumb" style="background-image:url('assets/img/vms-thumb.png');background-size:cover;background-position:center;"></div>
         <div class="content">
